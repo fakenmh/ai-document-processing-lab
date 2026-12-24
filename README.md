@@ -60,7 +60,7 @@ Os resultados incluem status, referências fictícias e eventos estruturados; n�
 | Idempotência | Duplicidade sequencial e concorrente no adaptador em memória |
 | Falhas | Identificador ausente, rejeição explícita e timeout sem reenvio |
 
-**Validação local:** 14 de 14 testes aprovados no Node.js 24.24.0. O workflow de CI incluído configura Node 22 e 24; sua execução remota não foi realizada.
+**Validação local:** 14 de 14 testes aprovados no Node.js 24.24.0. O workflow de CI configura Node 22 e 24; a execução no [GitHub Actions](https://github.com/fakenmh/ai-document-processing-lab/actions/runs/51500105007) foi concluída com sucesso.
 
 ## Organização
 
